@@ -34,7 +34,7 @@ class Odam:
     def salomlash(self):
         print("Salom, men " + self.ism)
 
-p1 = Odam("Ali", 20)
+p1 = Odam("Ali", 30)
 p1.salomlash()
 print(p1.yosh)
 
